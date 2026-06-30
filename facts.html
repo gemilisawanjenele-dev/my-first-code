@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Random Fun Facts</title>
+    <style>
+        body { font-family: Arial; max-width: 600px; margin: 50px auto; padding: 20px; text-align: center; background: #f0f8ff; }
+        h1 { color: #2c3e50; }
+        #fact { font-size: 20px; padding: 30px; background: white; border-radius: 12px; box-shadow: 0 2px 8px #ccc; margin: 25px 0; min-height: 80px; }
+        button { padding: 12px 24px; font-size: 16px; background: #3498db; color: white; border: none; border-radius: 8px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h1>✨ Random Fun Facts ✨</h1>
+    <div id="fact">Click the button to see a fun fact!</div>
+    <button onclick="showFact()">Show New Fact</button>
+
+    <script>
+        const facts = [
+            "The first computer virus was created in 1983.",
+            "There are over 700 programming languages.",
+            "The first computer mouse was made of wood.",
+            "HTML was released in 1993.",
+            "Learning to code opens new career paths.",
+            "Technology helps us solve problems every day."
+        ];
+        function showFact() {
+            const random = Math.floor(Math.random() * facts.length);
+            document.getElementById("fact").textContent = facts[random];
+        }
+    </script>
+</body>
+</html>
